@@ -10,7 +10,7 @@
 |---|---|---|
 | **WebGL 2 Engine & RPG Maker MZ Plugin Code** (`rpgmaker-webgl2-kit/*.js`) | **MIT License** | Permitted (including commercial indie games on Steam / itch.io) |
 | **Pretrained Model Weights & Shaders** (`.onnx`, `.glsl`, embedded FP16 weights) | **CC-BY-NC-4.0** | Non-commercial free; commercial media players, IPTV apps, upscalers, and video tools require a commercial license |
-| **Additional Indie Game Grant** *(bundled WebGL 2 kit weights only)* | **Supplemental Grant** (alongside `CC-BY-NC-4.0`) | Free to bundle in commercial indie games earning under \$50,000 USD annual gross revenue with credit to **PAI Studio** |
+| **Additional Indie Game Grant** *(bundled WebGL 2 kit weights only)* | **Supplemental Grant** (alongside `CC-BY-NC-4.0`) | Free to bundle in commercial indie games earning under $50,000 USD annual gross revenue with credit to **PAI Studio** |
 
 ---
 
@@ -93,23 +93,23 @@ Validated on real-world **RPG Maker MZ / NW.js** titles across **25 monitor, DPI
 ### 5.1 Track 1 — `2x Real` Super-Resolution
 | Model Name | Origin | Fused Params | Avg PSNR (dB) | Avg SSIM | Avg ESR | Avg Halo ↓ | Q1 Clean PSNR | Q2 Stream PSNR | Q3 Heavy PSNR | CPU Median (ms)* |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Bicubic_2x (Baseline) | Baseline | 0 | 28.535 | 0.8280 | 0.923 | 0.0330 | 30.139 | 28.371 | 27.095 | 0.2 |
-| **2x_EdgeSPAN_Nano_Real_v1** | EdgeSPAN | 1,865 | 28.927 | 0.8405 | 0.900 | 0.0410 | 30.638 | 28.781 | 27.361 | 4.1 |
-| **2x_EdgeSPAN_Lite_Real_v1** | EdgeSPAN | 4,869 | 28.962 | 0.8415 | 0.896 | 0.0450 | 30.685 | 28.817 | 27.385 | 3.6 |
-| **2x_EdgeSPAN_Balanced_Real_v1** | EdgeSPAN | 24,296 | 29.116 | 0.8452 | 0.899 | 0.0610 | 30.901 | 28.970 | 27.477 | 11.8 |
-| **2x_EdgeSPAN_High_Real_v1** | EdgeSPAN | 133,413 | 29.281 | 0.8487 | 0.887 | 0.0650 | 31.124 | 29.145 | 27.573 | 45.3 |
-| **2x_EdgeSPAN_Ultra_Real_v1** | EdgeSPAN | 263,717 | 29.506 | 0.8547 | 0.866 | 0.0540 | 31.330 | 29.351 | 27.837 | 50.5 |
 | **2x_EdgeSPAN_Max_Real_v1** | EdgeSPAN | 920,237 | 29.937 | 0.8649 | 0.840 | 0.0400 | 31.797 | 29.724 | 28.289 | 131.4 |
+| **2x_EdgeSPAN_Ultra_Real_v1** | EdgeSPAN | 263,717 | 29.506 | 0.8547 | 0.866 | 0.0540 | 31.330 | 29.351 | 27.837 | 50.5 |
+| **2x_EdgeSPAN_High_Real_v1** | EdgeSPAN | 133,413 | 29.281 | 0.8487 | 0.887 | 0.0650 | 31.124 | 29.145 | 27.573 | 45.3 |
+| **2x_EdgeSPAN_Balanced_Real_v1** | EdgeSPAN | 24,296 | 29.116 | 0.8452 | 0.899 | 0.0610 | 30.901 | 28.970 | 27.477 | 11.8 |
+| **2x_EdgeSPAN_Lite_Real_v1** | EdgeSPAN | 4,869 | 28.962 | 0.8415 | 0.896 | 0.0450 | 30.685 | 28.817 | 27.385 | 3.6 |
+| **2x_EdgeSPAN_Nano_Real_v1** | EdgeSPAN | 1,865 | 28.927 | 0.8405 | 0.900 | 0.0410 | 30.638 | 28.781 | 27.361 | 4.1 |
+| Bicubic_2x (Baseline) | Baseline | 0 | 28.535 | 0.8280 | 0.923 | 0.0330 | 30.139 | 28.371 | 27.095 | 0.2 |
+| 2xLiveActionV1_SPAN (Market) | Market | 2,221,140 | 28.260 | 0.8353 | 0.955 | 0.2420 | 29.349 | 28.242 | 27.189 | 117.2 |
+| 2xNomosUni_esrgan_multijpg (Market) | Market | 16,703,171 | 28.235 | 0.8358 | 0.866 | 0.0930 | 29.801 | 28.081 | 26.823 | 751.7 |
 | ArtCNN_C4F16 (Market) | Market | 12,342 | 28.055 | 0.8251 | 1.064 | 0.2970 | 29.917 | 27.706 | 26.541 | 3.1 |
 | ArtCNN_C4F32 (Market) | Market | 47,718 | 28.044 | 0.8262 | 1.070 | 0.3480 | 29.953 | 27.642 | 26.538 | 6.8 |
+| ArtCNN_R16F96 (Market) | Market | 4,073,382 | 28.027 | 0.8297 | 1.081 | 0.4970 | 29.853 | 27.686 | 26.543 | 420.5 |
 | ArtCNN_R8F64 (Market) | Market | 926,150 | 27.988 | 0.8280 | 1.072 | 0.4380 | 29.828 | 27.632 | 26.504 | 98.9 |
 | 2xNomosUni_span_multijpg (Market) | Market | 2,221,140 | 26.900 | 0.8433 | 0.939 | 0.2570 | 28.080 | 26.766 | 25.853 | 117.0 |
-| 2xLiveActionV1_SPAN (Market) | Market | 2,221,140 | 28.260 | 0.8353 | 0.955 | 0.2420 | 29.349 | 28.242 | 27.189 | 117.2 |
-| ArtCNN_R16F96 (Market) | Market | 4,073,382 | 28.027 | 0.8297 | 1.081 | 0.4970 | 29.853 | 27.686 | 26.543 | 420.5 |
+| RealESRGAN_x2plus (Market) | Market | 16,703,171 | 26.864 | 0.7996 | 0.899 | 0.3220 | 27.382 | 26.986 | 26.225 | 762.9 |
 | SwinIR-S_x2 (Market ViT) | Market | 910,152 | 25.235 | 0.7727 | 1.292 | 1.3890 | 25.506 | 25.234 | 24.964 | 1322.7 |
 | SwinIR-M_x2 (Market ViT) | Market | 11,752,487 | 24.787 | 0.7571 | 1.322 | 1.4750 | 24.788 | 24.873 | 24.700 | 4482.5 |
-| 2xNomosUni_esrgan_multijpg (Market) | Market | 16,703,171 | 28.235 | 0.8358 | 0.866 | 0.0930 | 29.801 | 28.081 | 26.823 | 751.7 |
-| RealESRGAN_x2plus (Market) | Market | 16,703,171 | 26.864 | 0.7996 | 0.899 | 0.3220 | 27.382 | 26.986 | 26.225 | 762.9 |
 
 #### Track 1 Per-Condition SSIM & Halo
 | Model Name | Q1 Clean SSIM | Q2 Stream SSIM | Q3 Heavy SSIM | Q1 Clean Halo ↓ | Q2 Stream Halo ↓ | Q3 Heavy Halo ↓ |
@@ -135,22 +135,22 @@ Validated on real-world **RPG Maker MZ / NW.js** titles across **25 monitor, DPI
 ### 5.2 Track 2 — `2x Anime` Super-Resolution
 | Model Name | Origin | Fused Params | Avg PSNR (dB) | Avg SSIM | Avg ESR | Avg Halo ↓ | Q1 Clean PSNR | Q2 Stream PSNR | Q3 Heavy PSNR | CPU Median (ms)* |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Bicubic_2x (Baseline) | Baseline | 0 | 24.799 | 0.7553 | 0.941 | 0.0430 | 26.084 | 24.696 | 23.616 | 0.3 |
-| **2x_EdgeSPAN_Nano_Anime_v1** | EdgeSPAN | 1,865 | 25.719 | 0.7717 | 0.900 | 0.0710 | 27.223 | 25.656 | 24.279 | 4.2 |
-| **2x_EdgeSPAN_Lite_Anime_v1** | EdgeSPAN | 4,869 | 25.886 | 0.7735 | 0.895 | 0.0880 | 27.451 | 25.826 | 24.381 | 4.7 |
-| **2x_EdgeSPAN_Balanced_Anime_v1** | EdgeSPAN | 24,296 | 26.188 | 0.7758 | 0.912 | 0.1230 | 27.847 | 26.172 | 24.544 | 13.4 |
-| **2x_EdgeSPAN_High_Anime_v1** | EdgeSPAN | 133,413 | 26.396 | 0.7777 | 0.896 | 0.1090 | 28.059 | 26.415 | 24.714 | 38.2 |
-| **2x_EdgeSPAN_Ultra_Anime_v1** | EdgeSPAN | 263,717 | 26.586 | 0.7826 | 0.900 | 0.1110 | 28.426 | 26.526 | 24.805 | 45.2 |
 | **2x_EdgeSPAN_Max_Anime_v1** | EdgeSPAN | 920,237 | 27.053 | 0.7882 | 0.889 | 0.0950 | 29.147 | 26.856 | 25.157 | 119.8 |
+| AnimeSharpV4_RCAN (Market) | Market | 15,444,643 | 26.776 | 0.7733 | 0.827 | 0.0560 | 28.309 | 26.746 | 25.273 | 2216.6 |
+| AnimeSharpV4_Fast_RCAN_PU (Market) | Market | 15,597,539 | 26.766 | 0.7769 | 0.882 | 0.0580 | 28.874 | 26.460 | 24.965 | 640.5 |
+| **2x_EdgeSPAN_Ultra_Anime_v1** | EdgeSPAN | 263,717 | 26.586 | 0.7826 | 0.900 | 0.1110 | 28.426 | 26.526 | 24.805 | 45.2 |
+| **2x_EdgeSPAN_High_Anime_v1** | EdgeSPAN | 133,413 | 26.396 | 0.7777 | 0.896 | 0.1090 | 28.059 | 26.415 | 24.714 | 38.2 |
+| **2x_EdgeSPAN_Balanced_Anime_v1** | EdgeSPAN | 24,296 | 26.188 | 0.7758 | 0.912 | 0.1230 | 27.847 | 26.172 | 24.544 | 13.4 |
+| **2x_EdgeSPAN_Lite_Anime_v1** | EdgeSPAN | 4,869 | 25.886 | 0.7735 | 0.895 | 0.0880 | 27.451 | 25.826 | 24.381 | 4.7 |
+| **2x_EdgeSPAN_Nano_Anime_v1** | EdgeSPAN | 1,865 | 25.719 | 0.7717 | 0.900 | 0.0710 | 27.223 | 25.656 | 24.279 | 4.2 |
+| AnimeSharpV2_MoSR_Sharp (Market) | Market | 4,315,296 | 25.332 | 0.7444 | 0.759 | 0.0400 | 26.867 | 25.144 | 23.985 | 771.9 |
 | ArtCNN_C4F16 (Market) | Market | 12,342 | 24.879 | 0.7522 | 1.097 | 0.3410 | 26.850 | 24.458 | 23.329 | 2.9 |
+| Bicubic_2x (Baseline) | Baseline | 0 | 24.799 | 0.7553 | 0.941 | 0.0430 | 26.084 | 24.696 | 23.616 | 0.3 |
 | AnimeJaNai_V3_SuperUltraCompact (Market) | Market | 45,156 | 24.666 | 0.7403 | 0.820 | 0.0350 | 25.429 | 24.708 | 23.862 | 17.9 |
-| Ani4Kv2_G6i2_Compact (Market) | Market | 600,652 | 24.300 | 0.7026 | 0.659 | 0.0630 | 25.363 | 24.140 | 23.397 | 88.9 |
 | AnimeJaNai_V3_UltraCompact (Market) | Market | 304,716 | 24.441 | 0.7452 | 0.958 | 0.0930 | 25.589 | 24.192 | 23.542 | 46.6 |
+| Ani4Kv2_G6i2_Compact (Market) | Market | 600,652 | 24.300 | 0.7026 | 0.659 | 0.0630 | 25.363 | 24.140 | 23.397 | 88.9 |
 | AnimeJaNai_V3_Compact (Market) | Market | 600,652 | 24.226 | 0.7380 | 0.973 | 0.1340 | 25.065 | 23.995 | 23.619 | 86.3 |
 | AnimeJaNai_V3Sharp1_Compact (Market) | Market | 600,652 | 23.728 | 0.7262 | 1.131 | 0.4750 | 24.846 | 23.488 | 22.850 | 84.5 |
-| AnimeSharpV2_MoSR_Sharp (Market) | Market | 4,315,296 | 25.332 | 0.7444 | 0.759 | 0.0400 | 26.867 | 25.144 | 23.985 | 771.9 |
-| AnimeSharpV4_Fast_RCAN_PU (Market) | Market | 15,597,539 | 26.766 | 0.7769 | 0.882 | 0.0580 | 28.874 | 26.460 | 24.965 | 640.5 |
-| AnimeSharpV4_RCAN (Market) | Market | 15,444,643 | 26.776 | 0.7733 | 0.827 | 0.0560 | 28.309 | 26.746 | 25.273 | 2216.6 |
 
 #### Track 2 Per-Condition SSIM & Halo
 | Model Name | Q1 Clean SSIM | Q2 Stream SSIM | Q3 Heavy SSIM | Q1 Clean Halo ↓ | Q2 Stream Halo ↓ | Q3 Heavy Halo ↓ |
@@ -175,15 +175,15 @@ Validated on real-world **RPG Maker MZ / NW.js** titles across **25 monitor, DPI
 ### 5.3 Track 3 — `1x Real` Restoration
 | Model Name | Origin | Fused Params | Avg PSNR (dB) | Avg SSIM | Avg ESR | Avg Halo ↓ | Q1 Mild Q85 PSNR | Q2 Stream Q55 PSNR | Q3 Heavy Q30 PSNR | CPU Median (ms)* |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Degraded_Input (Baseline) | Baseline | 0 | 33.896 | 0.9195 | 0.956 | 0.0490 | 38.099 | 32.392 | 31.198 | 0.1 |
-| **1x_EdgeSPAN_RestoreNano_Real_v1** | EdgeSPAN | 1,442 | 34.382 | 0.9280 | 0.900 | 0.0230 | 38.318 | 32.695 | 32.133 | 6.3 |
-| **1x_EdgeSPAN_RestoreLite_Real_v1** | EdgeSPAN | 2,626 | 34.513 | 0.9288 | 0.900 | 0.0210 | 38.446 | 32.823 | 32.271 | 7.4 |
-| **1x_EdgeSPAN_RestoreBalanced_Real_v1** | EdgeSPAN | 23,829 | 34.673 | 0.9314 | 0.893 | 0.0180 | 38.321 | 33.109 | 32.589 | 39.2 |
 | **1x_EdgeSPAN_RestoreHigh_Real_v1** | EdgeSPAN | 185,573 | 34.729 | 0.9323 | 0.895 | 0.0180 | 38.381 | 33.160 | 32.646 | 90.8 |
-| 1x-WB-Denoise (Market) | Market | 150,275 | 28.882 | 0.9046 | 1.029 | 0.4590 | 29.575 | 28.931 | 28.140 | 94.5 |
+| **1x_EdgeSPAN_RestoreBalanced_Real_v1** | EdgeSPAN | 23,829 | 34.673 | 0.9314 | 0.893 | 0.0180 | 38.321 | 33.109 | 32.589 | 39.2 |
+| **1x_EdgeSPAN_RestoreLite_Real_v1** | EdgeSPAN | 2,626 | 34.513 | 0.9288 | 0.900 | 0.0210 | 38.446 | 32.823 | 32.271 | 7.4 |
 | 1xDeJPG_OmniSR (Market) | Market | 779,411 | 34.468 | 0.9211 | 0.942 | 0.0430 | 38.678 | 32.966 | 31.759 | 5034.4 |
-| 1x-ITF-SkinDiffDetail-Lite (Market) | Market | 5,002,659 | 31.000 | 0.8833 | 1.114 | 0.2660 | 32.683 | 31.282 | 29.036 | 3113.3 |
+| **1x_EdgeSPAN_RestoreNano_Real_v1** | EdgeSPAN | 1,442 | 34.382 | 0.9280 | 0.900 | 0.0230 | 38.318 | 32.695 | 32.133 | 6.3 |
+| Degraded_Input (Baseline) | Baseline | 0 | 33.896 | 0.9195 | 0.956 | 0.0490 | 38.099 | 32.392 | 31.198 | 0.1 |
 | 1xDeJPG_realplksr_otf (Market) | Market | 7,363,715 | 31.652 | 0.9112 | 1.013 | 0.2850 | 33.140 | 31.627 | 30.190 | 6256.9 |
+| 1x-ITF-SkinDiffDetail-Lite (Market) | Market | 5,002,659 | 31.000 | 0.8833 | 1.114 | 0.2660 | 32.683 | 31.282 | 29.036 | 3113.3 |
+| 1x-WB-Denoise (Market) | Market | 150,275 | 28.882 | 0.9046 | 1.029 | 0.4590 | 29.575 | 28.931 | 28.140 | 94.5 |
 
 #### Track 3 Per-Condition SSIM & Halo
 | Model Name | Q1 Mild Q85 SSIM | Q2 Stream Q55 SSIM | Q3 Heavy Q30 SSIM | Q1 Mild Q85 Halo ↓ | Q2 Stream Q55 Halo ↓ | Q3 Heavy Q30 Halo ↓ |
@@ -201,14 +201,14 @@ Validated on real-world **RPG Maker MZ / NW.js** titles across **25 monitor, DPI
 ### 5.4 Track 4 — `1x Anime` Restoration
 | Model Name | Origin | Fused Params | Avg PSNR (dB) | Avg SSIM | Avg ESR | Avg Halo ↓ | Q1 Mild Q85 PSNR | Q2 Stream Q55 PSNR | Q3 Heavy Q30 PSNR | CPU Median (ms)* |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Degraded_Input (Baseline) | Baseline | 0 | 31.635 | 0.9264 | 0.963 | 0.0610 | 37.084 | 29.245 | 28.577 | 0.0 |
-| **1x_EdgeSPAN_RestoreNano_Anime_v1** | EdgeSPAN | 1,442 | 31.583 | 0.9234 | 0.897 | 0.0250 | 35.602 | 29.489 | 29.657 | 8.1 |
-| **1x_EdgeSPAN_RestoreLite_Anime_v1** | EdgeSPAN | 2,626 | 31.622 | 0.9221 | 0.896 | 0.0210 | 35.475 | 29.575 | 29.817 | 9.5 |
-| **1x_EdgeSPAN_RestoreBalanced_Anime_v1** | EdgeSPAN | 23,829 | 31.874 | 0.9259 | 0.908 | 0.0220 | 35.437 | 29.921 | 30.265 | 45.9 |
-| **1x_EdgeSPAN_RestoreHigh_Anime_v1** | EdgeSPAN | 185,573 | 32.102 | 0.9300 | 0.914 | 0.0220 | 35.885 | 30.054 | 30.368 | 96.7 |
-| 1x-WB-Denoise (Market) | Market | 150,275 | 26.415 | 0.9083 | 1.072 | 0.4570 | 27.618 | 26.045 | 25.582 | 96.3 |
 | 1xDeJPG_OmniSR (Market) | Market | 779,411 | 32.574 | 0.9323 | 0.945 | 0.0460 | 38.172 | 29.981 | 29.569 | 5027.3 |
+| **1x_EdgeSPAN_RestoreHigh_Anime_v1** | EdgeSPAN | 185,573 | 32.102 | 0.9300 | 0.914 | 0.0220 | 35.885 | 30.054 | 30.368 | 96.7 |
+| **1x_EdgeSPAN_RestoreBalanced_Anime_v1** | EdgeSPAN | 23,829 | 31.874 | 0.9259 | 0.908 | 0.0220 | 35.437 | 29.921 | 30.265 | 45.9 |
+| Degraded_Input (Baseline) | Baseline | 0 | 31.635 | 0.9264 | 0.963 | 0.0610 | 37.084 | 29.245 | 28.577 | 0.0 |
+| **1x_EdgeSPAN_RestoreLite_Anime_v1** | EdgeSPAN | 2,626 | 31.622 | 0.9221 | 0.896 | 0.0210 | 35.475 | 29.575 | 29.817 | 9.5 |
+| **1x_EdgeSPAN_RestoreNano_Anime_v1** | EdgeSPAN | 1,442 | 31.583 | 0.9234 | 0.897 | 0.0250 | 35.602 | 29.489 | 29.657 | 8.1 |
 | 1xDeJPG_realplksr_otf (Market) | Market | 7,363,715 | 28.234 | 0.9069 | 1.088 | 0.8310 | 30.673 | 27.345 | 26.685 | 6124.0 |
+| 1x-WB-Denoise (Market) | Market | 150,275 | 26.415 | 0.9083 | 1.072 | 0.4570 | 27.618 | 26.045 | 25.582 | 96.3 |
 
 #### Track 4 Per-Condition SSIM & Halo
 | Model Name | Q1 Mild Q85 SSIM | Q2 Stream Q55 SSIM | Q3 Heavy Q30 SSIM | Q1 Mild Q85 Halo ↓ | Q2 Stream Q55 Halo ↓ | Q3 Heavy Q30 Halo ↓ |
