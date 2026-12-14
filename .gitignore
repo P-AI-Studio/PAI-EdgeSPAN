@@ -1,0 +1,17 @@
+# Python & local benchmark artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+bench_*.py
+assemble_release.py
+*.log
+
+# Private / proprietary assets (never commit)
+*.pt
+*Android_NNAPI*
+_OLD_ARCHIVE_DELETE_ME/
+
+# OS files
+.DS_Store
+Thumbs.db

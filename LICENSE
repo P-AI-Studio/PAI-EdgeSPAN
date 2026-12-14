@@ -1,0 +1,45 @@
+PAI EdgeSPAN v1 — Model Weights & Shaders License
+Copyright (c) 2026 PAI Studio
+
+1. BASE LICENSE: CREATIVE COMMONS ATTRIBUTION-NONCOMMERCIAL 4.0 INTERNATIONAL (CC BY-NC 4.0)
+
+All pretrained model weights, ONNX graphs, mpv GLSL shaders, and embedded FP16
+weight payloads distributed in this repository and its GitHub Releases are
+licensed under the Creative Commons Attribution-NonCommercial 4.0 International
+License (CC BY-NC 4.0).
+
+Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Under CC BY-NC 4.0, you are free to:
+- Share: copy and redistribute the material in any medium or format.
+- Adapt: remix, transform, and build upon the material.
+
+Under the following terms:
+- Attribution: You must give appropriate credit to "PAI Studio (PAI EdgeSPAN v1)",
+  provide a link to the license, and indicate if changes were made.
+- NonCommercial: You may not use the material for commercial purposes except as
+  explicitly permitted under Section 2 below or a separate written commercial
+  license from PAI Studio.
+
+================================================================================
+
+2. ADDITIONAL INDIE GAME GRANT (SUPPLEMENTAL PERMISSION)
+
+Separate from and in addition to the CC BY-NC 4.0 license above, PAI Studio
+grants an additional limited commercial permission ONLY for the pretrained
+weights bundled inside `PAI_EdgeSPAN_v1.0.0_3DCG_WebGL2_Kit` (`Balanced`,
+`High`, and `Ultra` WebGL 2 bundles):
+
+- Scope: You may bundle and distribute those WebGL 2 kit weights inside a
+  commercial standalone video game (e.g., distributed on Steam, itch.io, GOG,
+  or direct download) at no cost, provided that:
+  1. Your studio/individual entity earns less than $50,000 USD in annual gross
+     revenue across all products; AND
+  2. You include clear attribution to "PAI Studio — PAI EdgeSPAN v1" in your
+     game's credits or About screen.
+
+- Exclusions (Commercial License Required):
+  This Additional Indie Game Grant does NOT cover commercial media players,
+  IPTV apps, standalone upscalers, video editors, SaaS/cloud upscaling APIs,
+  or game studios earning $50,000 USD or more in annual gross revenue.
+  For commercial licensing inquiries, please contact PAI Studio via GitHub.
